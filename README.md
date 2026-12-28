@@ -60,7 +60,7 @@ dsh → 插件 → **dsh-next-predict** → **设置**：
 | 每日上限 | 300 | 超过后当天留空 |
 | 上下文轮数 | 6 | 送给模型最近几轮 |
 | 建议字数上限 | 80 | 超过的候选丢弃 |
-| 请求超时 | 10000ms | 超时按失败，留空 |
+| 请求超时 | 60000ms | 超时按失败，留空（`high` 思考实测要 ~33s，别设太小） |
 | 输出 token 上限 | 4096 | 含思考的 reasoning token；`high` 思考时要留够，太小会被思考吃光导致内容为空 |
 
 配置写在 `~/.dsh/profiles/desktop/cordis.patch.yml` 的 `- id: next-predict` 行，改完即时生效。

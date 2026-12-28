@@ -79,7 +79,9 @@ export const POLICY_DEFAULTS = Object.freeze({
   dailyCap: 300,
   ttlMs: 10 * 60 * 1000,
   delayMs: 300,
-  timeoutMs: 10_000,
+  // high 思考很慢：GLM-5.3-Flash + reasoning_effort: high 实测 3 轮/1229 字 prompt 要 ~33s
+  // （reasoning_tokens ~1.7k），10s 会超时被掐（记 Error 且无建议）。默认 60s。
+  timeoutMs: 60_000,
   // 输出上限要容得下「高思考」的 reasoning token：200 会被思考吃光导致 content 为空
   // （GLM-5.3-Flash + reasoning_effort: high 实测 finish=length、content=""）；默认 4096。
   maxTokens: 4096,
