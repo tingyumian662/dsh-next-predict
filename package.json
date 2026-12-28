@@ -1,6 +1,6 @@
 {
   "name": "dsh-next-predict",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Codex 式输入框预测 for DeepSeek Harness：每轮回复结束后预测你下一句最可能说什么，以灰字显示在空输入框，按 Tab 采纳为可编辑文本（不自动发送）；没有有依据的下一步则弃权。",
   "keywords": [
     "dsh",
