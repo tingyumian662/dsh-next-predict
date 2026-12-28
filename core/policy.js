@@ -81,6 +81,6 @@ export const POLICY_DEFAULTS = Object.freeze({
   delayMs: 300,
   timeoutMs: 10_000,
   // 输出上限要容得下「高思考」的 reasoning token：200 会被思考吃光导致 content 为空
-  // （GLM-5.3-Flash + reasoning_effort: high 实测 finish=length、content=""）；2048 足够。
-  maxTokens: 2048,
+  // （GLM-5.3-Flash + reasoning_effort: high 实测 finish=length、content=""）；默认 4096。
+  maxTokens: 4096,
 })

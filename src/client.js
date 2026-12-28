@@ -144,6 +144,7 @@ const CARD_DEFAULTS = {
   maxChars: 80,
   timeoutMs: 10000,
   dailyCap: 300,
+  maxTokens: 4096,
 }
 
 const CARD_CSS = [
@@ -284,6 +285,7 @@ function NextPredictSettings(props) {
   const maxChars = String(shown('maxChars'))
   const timeoutMs = String(shown('timeoutMs'))
   const dailyCap = String(shown('dailyCap'))
+  const maxTokens = String(shown('maxTokens'))
 
   const write = (field, value) => {
     if (form.mutate === null) {
@@ -447,6 +449,7 @@ function NextPredictSettings(props) {
     sections.push(numberField('maxTurns', '上下文轮数', maxTurns, '送给模型最近几轮对话'))
     sections.push(numberField('maxChars', '建议字数上限', maxChars, '超过这个长度的候选会被丢掉'))
     sections.push(numberField('timeoutMs', '请求超时（毫秒）', timeoutMs, '超时按失败处理，灰字留空'))
+    sections.push(numberField('maxTokens', '输出 token 上限', maxTokens, '含思考的 reasoning token；high 思考时要留够（默认 4096）'))
 
     let statusNode
     if (status === null) {
