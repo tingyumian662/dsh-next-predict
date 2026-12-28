@@ -1,0 +1,12 @@
+# dsh-next-predict —— bundle patch。
+#
+# 插入一条 Host 级插件行（id `next-predict`，宿主服务用这个 id 寻址本插件的设置命名空间）。
+# id 同时是设置卡的键，定了就不要改。
+#
+# 安装：在 dsh 插件市场（发现页）点安装，或
+#   dsh plugin --profile desktop add dsh-next-predict
+# 然后重启 dsh。
+
+- insert:
+    - id: next-predict
+      name: 'dsh-next-predict'

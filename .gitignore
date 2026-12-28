@@ -1,0 +1,11 @@
+node_modules/
+_tmp/
+*.log
+
+# 本地运行数据（~/.dsh/next-predict 是正式位置；这里的 state/ 是早期开发残留）
+state/
+
+# 仅本地保留、不随仓库公开：ZCode 适配器、视频转写、工具脚本
+hosts/zcode/
+docs/
+tools/
